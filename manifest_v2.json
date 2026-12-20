@@ -1,0 +1,85 @@
+{
+  "item": {
+    "id": "com.shatangju.play.manor",
+    "restype": "quick_app",
+    "name": "幽宅六室",
+    "description": "提着一盏灯，在六间相连的房间里找齐圣杯、头骨和护符。你得绕开桌椅，幽灵却可以直接穿墙。\n\n轻点地面行走，点箭头穿门。等幽灵现身，和它站到同一行或同一列，再用短程灯弹击退它。三颗心要撑过一个又一个夜晚，第五夜起最多有五只幽灵同时追你。暂停可查地图，也能保存后再来。\n\n改编自 Dreadhollow Manor。\n\n游戏免费，首次游玩需下载同名安卓同步器，解锁一次后可离线游玩。\n\n首次激活\n1. 打开腕上游戏，按提示下载《幽宅六室》同步器，先转存到自己的网盘再下载。\n2. 断开其他管理工具的设备连接，保持小米运动健康在后台连接手环或手表。\n3. 打开同步器，允许通信权限，点击「解锁游戏」。未弹出授权时可点「申请权限」。\n预览为模拟器游戏画面。",
+    "preview": [
+      "media/shot0.png",
+      "media/shot1.png",
+      "media/shot2.png",
+      "media/shot3.png",
+      "media/shot4.png",
+      "media/shot5.png",
+      "media/shot6.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "安卓同步器（请先转存）",
+      "url": "https://pan.quark.cn/s/c0ba08c7a394",
+      "icon": "download"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-RedmiWatch5-eSIM-6-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9-10-11-1.0.0.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/幽宅六室-手环9Pro-10Pro-1.0.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
